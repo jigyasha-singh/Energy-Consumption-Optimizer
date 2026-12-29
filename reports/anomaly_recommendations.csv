@@ -1,0 +1,138 @@
+DateTime,Global_active_power,Global_intensity,Anomaly_Status,Recommendation
+2010-11-20 18:00:00,5.626833333333334,24.72,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-21 11:00:00,5.0908,22.01,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-21 14:00:00,4.638199999999999,19.766666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-15 20:00:00,4.619633333333334,19.69,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-21 15:00:00,4.5135,19.023333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-04 20:00:00,4.462599999999999,19.023333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-04 08:00:00,4.4189,18.50333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-13 14:00:00,4.173933333333333,17.27,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-14 15:00:00,4.1565666666666665,17.94333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-14 19:00:00,4.117766666666666,17.78666666666667,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-17 12:00:00,4.059933333333333,16.923333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-04 19:00:00,4.053766666666666,17.540000000000003,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-08 15:00:00,3.969,16.473333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-11 21:00:00,3.946366666666667,16.756666666666668,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-06-23 21:00:00,3.9411,17.09333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-02 20:00:00,3.9403,16.633333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-13 12:00:00,3.924133333333333,16.663333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-10 21:00:00,3.9012666666666656,16.556666666666665,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-04-11 21:00:00,3.883133333333333,16.71333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-06 18:00:00,3.877433333333333,16.636666666666667,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-13 18:00:00,3.8424,16.1,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-06 19:00:00,3.84,16.523333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-18 12:00:00,3.836433333333333,16.136666666666667,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-15 23:00:00,3.819833333333333,16.073333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-04-11 20:00:00,3.816133333333333,16.246666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-15 21:00:00,3.7895666666666665,16.336666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-09 20:00:00,3.7867,16.493333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-02 19:00:00,3.7739,16.336666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-18 19:00:00,3.7569666666666666,15.88,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-15 21:00:00,3.7538,15.933333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-02 21:00:00,3.749733333333333,15.896666666666668,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-24 14:00:00,3.734,15.753333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-18 09:00:00,3.6570666666666662,15.453333333333337,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-04 10:00:00,3.626633333333333,15.38,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-04-17 10:00:00,3.5854666666666666,15.013333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-02 12:00:00,3.5630666666666664,15.186666666666667,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-19 18:00:00,3.5383333333333336,15.203333333333337,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-02 13:00:00,3.525233333333333,15.013333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-08 09:00:00,3.518333333333333,14.786666666666669,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-27 18:00:00,3.4924666666666666,14.893333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-10 19:00:00,3.4918,14.84,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-16 14:00:00,3.486166666666666,14.756666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-29 18:00:00,3.412,14.88,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-08 08:00:00,3.4103,14.263333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-03 11:00:00,3.395,14.86,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-18 18:00:00,3.391466666666666,14.413333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-03 20:00:00,3.389533333333333,14.266666666666667,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-10 10:00:00,3.372,14.573333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-24 08:00:00,3.356266666666667,14.246666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-07-01 00:00:00,3.3290333333333333,14.37,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-15 12:00:00,3.321066666666667,14.273333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-23 21:00:00,3.3083,14.446666666666664,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-10 11:00:00,3.2857333333333334,14.15,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-02-21 17:00:00,3.2794000000000003,14.016666666666667,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-08 21:00:00,3.273033333333333,13.986666666666668,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-23 17:00:00,3.2707333333333333,13.69,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-20 19:00:00,3.2597,14.306666666666668,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-06-05 23:00:00,3.248333333333333,14.183333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-18 13:00:00,3.2431,13.62,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-04 11:00:00,3.2412666666666667,13.713333333333331,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-14 09:00:00,3.2096,13.666666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-24 11:00:00,3.1818666666666666,13.306666666666668,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-16 19:00:00,3.1688666666666667,13.47,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-22 18:00:00,3.1683000000000003,13.906666666666666,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-04-24 21:00:00,3.143333333333333,13.706666666666669,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-31 13:00:00,3.1350333333333333,13.236666666666668,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-30 11:00:00,3.133233333333333,13.65,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-05 21:00:00,3.1247,13.473333333333333,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-22 10:00:00,3.105366666666667,13.183333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-11-04 21:00:00,3.097166666666667,13.093333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-11 19:00:00,3.093166666666667,13.343333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-05-12 17:00:00,3.0760666666666667,13.0,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-06-20 19:00:00,3.0546,12.91,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-24 14:00:00,3.0535666666666668,12.853333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-08-27 19:00:00,3.052666666666666,12.76,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-11 21:00:00,3.043,12.823333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-08 12:00:00,3.042466666666667,13.023333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-13 14:00:00,3.0405666666666664,12.543333333333331,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-06-05 22:00:00,3.0245666666666664,12.853333333333332,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-10-26 11:00:00,3.0101,12.333333333333334,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-03-28 20:00:00,3.0072,12.803333333333336,Anomaly,Review unusually high electricity consumption and investigate possible causes.
+2010-08-27 14:00:00,2.996566666666667,12.793333333333331,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-05-12 14:00:00,2.9855333333333336,12.393333333333334,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-05-13 18:00:00,2.979233333333333,12.54,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-09-17 16:00:00,2.9641666666666664,12.483333333333333,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-13 10:00:00,2.933266666666667,12.87,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-10-19 19:00:00,2.9301000000000004,12.4,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-05-22 12:00:00,2.9287,12.603333333333332,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-09-17 19:00:00,2.9272,12.37,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-02-06 15:00:00,2.893133333333333,12.09,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-11-11 15:00:00,2.8895,12.313333333333333,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-13 17:00:00,2.875266666666666,12.096666666666666,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-09-17 20:00:00,2.873133333333333,12.17,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-07-25 23:00:00,2.831366666666667,11.833333333333334,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-11-15 13:00:00,2.809266666666667,11.89,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-08-27 18:00:00,2.8016333333333336,11.823333333333332,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-05-02 21:00:00,2.776,11.71,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-06 00:00:00,2.7726,12.273333333333332,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-04-05 10:00:00,2.7682,11.99,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-28 19:00:00,2.7665,11.913333333333332,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-04-04 17:00:00,2.7621333333333333,11.71,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-02-07 19:00:00,2.7607,11.85,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-13 11:00:00,2.7022,11.96,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-05-26 19:00:00,2.6902,11.516666666666667,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-11-22 19:00:00,2.5895,11.156666666666666,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-10-27 11:00:00,2.5886,10.686666666666667,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-10-24 19:00:00,2.580433333333333,10.833333333333334,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-07 18:00:00,2.575333333333333,10.98,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-05-01 14:00:00,2.5501,10.866666666666667,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-28 14:00:00,2.519366666666667,10.666666666666666,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-12 19:00:00,2.5192,10.693333333333332,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-21 18:00:00,2.516233333333333,10.9,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-21 21:00:00,2.499,10.64,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-05-09 20:00:00,2.4892,10.563333333333333,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-08-27 15:00:00,2.477133333333333,10.486666666666668,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-04-24 18:00:00,2.4453,10.95,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-07 17:00:00,2.4348666666666663,10.246666666666666,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-17 18:00:00,2.4340333333333333,10.316666666666666,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-10-28 19:00:00,2.4235,10.146666666666668,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-09 13:00:00,2.4124,10.196666666666664,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-04-14 14:00:00,2.3629666666666664,10.026666666666667,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-04-14 13:00:00,2.3073,9.67,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-09-05 15:00:00,2.221833333333333,9.696666666666664,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-04-19 19:00:00,2.1934666666666667,9.38,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-12 12:00:00,2.1129333333333333,9.546666666666663,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-10-23 23:00:00,2.108,8.796666666666665,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-11-04 12:00:00,2.1015666666666664,8.94,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-22 17:00:00,2.0802666666666667,8.916666666666666,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-03-31 16:00:00,2.0605333333333333,8.813333333333333,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-06-13 19:00:00,2.030266666666667,8.736666666666668,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-04-07 14:00:00,2.0127333333333333,8.543333333333333,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-11-24 17:00:00,1.9389333333333332,8.223333333333333,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-10-05 15:00:00,1.905333333333333,8.27,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-11-11 12:00:00,1.8741333333333328,8.4,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-02-17 15:00:00,1.8552333333333333,7.823333333333333,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-09-14 11:00:00,1.7899,7.806666666666667,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
+2010-10-24 00:00:00,1.7188666666666668,7.62,Anomaly,Monitor this unusual consumption pattern and compare it with normal usage.
