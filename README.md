@@ -1,4 +1,9 @@
 ⚡ Energy Consumption Optimiser
+🚀 Live Dashboard
+
+Explore the deployed application here:
+
+👉 "Energy Consumption Optimizer – Live Dashboard" (https://energy-consumption-optimizer.streamlit.app/)
 
 Machine Learning Based Household Electricity Consumption Prediction and Optimisation
 
